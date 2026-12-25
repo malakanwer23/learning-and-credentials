@@ -1,36 +1,31 @@
-![Training & recognition · Software testing  /  AI  /  Data science](assets/overview.svg)
+# Training and recognition
 
-**[LinkedIn profile](https://www.linkedin.com/in/malak-anwer/)**　 · 　[Project portfolio](#project-portfolio)
+[Malak Anwer](https://www.linkedin.com/in/malak-anwer/) · 2026
 
-## Training and leadership
+## Software testing and team leadership
 
-Select a certificate to open its preview. The program index links to the original LinkedIn posts.
+I completed the Digital Egypt Pioneers Initiative’s Software Tester track and received a separate award for leading the team. The program ran from December 2025 to July 2026.
 
-| DEPI · Software testing | DEPI · Team leadership |
-| :---: | :---: |
-| [![DEPI · Software testing](assets/software-testing.jpg)](assets/software-testing.jpg) | [![DEPI · Team leadership](assets/team-leadership.jpg)](assets/team-leadership.jpg) |
+| Software Tester | Team Leader |
+| --- | --- |
+| [<img src="assets/software-testing.jpg" width="265" alt="DEPI software testing certificate">](assets/software-testing.jpg) | [<img src="assets/team-leadership.jpg" width="265" alt="DEPI team leader appreciation certificate">](assets/team-leadership.jpg) |
 
-| CREATIVA · Machine learning and AI | RoboTech · Computer vision |
-| :---: | :---: |
-| [![CREATIVA · Machine learning and AI](assets/machine-learning.jpg)](assets/machine-learning.jpg) | [![RoboTech · Computer vision](assets/computer-vision.jpg)](assets/computer-vision.jpg) |
+[Both certificates](https://www.linkedin.com/feed/update/urn:li:activity:7507799951309996032/) · [Graduation post](https://www.linkedin.com/feed/update/urn:li:activity:7498386524665802752/)
 
-| GCI World · Data science | CIB Egypt · Summer internship |
-| :---: | :---: |
-| [![GCI World · Data science](assets/data-science.jpg)](assets/data-science.jpg) | [![CIB Egypt · Summer internship](assets/banking.jpg)](assets/banking.jpg) |
+## Machine learning and data science
 
-### Program index
+| Certificate | Coursework |
+| --- | --- |
+| [<img src="assets/machine-learning.jpg" width="265" alt="CREATIVA completion certificate">](assets/machine-learning.jpg) | **[CREATIVA Innovation Hub, Mansoura](https://www.linkedin.com/feed/update/urn:li:activity:7508222586816856064/)**<br>120 hours of machine learning and AI training covering data preparation, supervised and unsupervised learning, and model evaluation. |
+| [<img src="assets/computer-vision.jpg" width="265" alt="RoboTech computer vision certificate">](assets/computer-vision.jpg) | **[RoboTech ASU](https://www.linkedin.com/feed/update/urn:li:activity:7506770999409852416/)**<br>Computer vision training on image augmentation, class imbalance and transfer learning. |
+| [<img src="assets/data-science.jpg" width="265" alt="GCI World completion certificate">](assets/data-science.jpg) | **[GCI World, University of Tokyo](https://www.linkedin.com/feed/update/urn:li:activity:7502723411111149568/)**<br>Python assignments, a competition and a final assessment in the Matsuo–Iwasawa Laboratory’s data science program. |
 
-These images are previews from LinkedIn. The posts document completion and recognition without independent issuer verification.
+## Banking
 
-| Program or recognition | Focus | Evidence |
-| --- | --- | --- |
-| CREATIVA Innovation Hub, Mansoura · Machine Learning & AI | 120 hours covering preprocessing, supervised and unsupervised learning, and model evaluation | [Completion](https://www.linkedin.com/feed/update/urn:li:activity:7508222586816856064/) |
-| Digital Egypt Pioneers Initiative · Software Tester | December 2025 – July 2026. Software testing, professional skills and business English | [Graduation](https://www.linkedin.com/feed/update/urn:li:activity:7507799951309996032/) · [Graduation event](https://www.linkedin.com/feed/update/urn:li:activity:7498386524665802752/) |
-| DEPI · Team Leader Recognition | Team coordination and communication during the tester track | [Recognition](https://www.linkedin.com/feed/update/urn:li:activity:7507799951309996032/) |
-| RoboTech ASU · AI Summer Training 2026 | Computer vision, augmentation, class imbalance, transfer learning and evaluation | [Completion](https://www.linkedin.com/feed/update/urn:li:activity:7506770999409852416/) |
-| University of Tokyo, Matsuo–Iwasawa Laboratory · GCI World April 2026 | Fundamental Theories and Implementations of Data Science. Python assignments, competition and final assessment | [Completion](https://www.linkedin.com/feed/update/urn:li:activity:7502723411111149568/) |
-| CIB Egypt · Summer Internship 2026 | Certificate of attendance covering retail and digital banking, risk, financial inclusion and generative AI | [Attendance](https://www.linkedin.com/feed/update/urn:li:activity:7500944899005980673/) |
+[<img src="assets/banking.jpg" width="360" alt="CIB Egypt certificate of attendance, August 2026">](assets/banking.jpg)
 
-## Project portfolio
+The [CIB Egypt summer internship](https://www.linkedin.com/feed/update/urn:li:activity:7500944899005980673/) covered retail and digital banking, financial inclusion, risk management and uses of generative AI in banking.
 
-[Oracle](https://github.com/malakanwer23/oracle-forms-database)　 · 　[Statistics](https://github.com/malakanwer23/us-vaccination-mortality-analysis)　 · 　[Void Warrior](https://github.com/malakanwer23/void-warrior-sfml)
+## Selected projects
+
+[Restaurant reservations](https://github.com/malakanwer23/oracle-forms-database) · [US vaccination and mortality](https://github.com/malakanwer23/us-vaccination-mortality-analysis) · [Void Warrior](https://github.com/malakanwer23/void-warrior-sfml)
