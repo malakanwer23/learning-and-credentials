@@ -1,6 +1,10 @@
-# Learning and credentials
+![Training & recognition · Software testing  /  AI  /  Data science](assets/overview.svg)
 
-Malak Anwer’s record of training and recognition in software testing, AI, data science and banking. Each link points to a first-person LinkedIn announcement. These posts document reported completion and do not provide independent issuer verification.
+**[LinkedIn profile](https://www.linkedin.com/in/malak-anwer/)**　 · 　[Project portfolio](#project-portfolio)
+
+## Training and leadership
+
+Six milestones across five programs. Each evidence link opens the original LinkedIn announcement. Issuer verification and certificate files are not included.
 
 | Program or recognition | Focus | Evidence |
 | --- | --- | --- |
@@ -13,4 +17,4 @@ Malak Anwer’s record of training and recognition in software testing, AI, data
 
 ## Project portfolio
 
-[Oracle database](https://github.com/malakanwer23/oracle-forms-database) · [Statistical analysis in R](https://github.com/malakanwer23/us-vaccination-mortality-analysis) · [Void Warrior](https://github.com/malakanwer23/void-warrior-sfml)
+[Oracle](https://github.com/malakanwer23/oracle-forms-database)　 · 　[Statistics](https://github.com/malakanwer23/us-vaccination-mortality-analysis)　 · 　[Void Warrior](https://github.com/malakanwer23/void-warrior-sfml)
