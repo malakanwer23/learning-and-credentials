@@ -4,7 +4,18 @@
 
 ![Six credentials from DEPI, GCI World, CREATIVA, RoboTech and CIB Egypt](assets/gallery.svg)
 
-Open a row for the certificate preview and the original announcement. The links lead to LinkedIn posts, not issuer verification pages.
+Choose a credential to open its image. Each post is a personal announcement, not an issuer verification page.
+
+| Organization | Credential | Recognition | LinkedIn |
+| --- | --- | --- | --- |
+| DEPI | [Software Tester](assets/software-testing.jpg) | Achievement | [Post](https://www.linkedin.com/feed/update/urn:li:activity:7507799951309996032/) |
+| DEPI | [Team Leader](assets/team-leadership.jpg) | Appreciation | [Post](https://www.linkedin.com/feed/update/urn:li:activity:7507799951309996032/) |
+| University of Tokyo · GCI World | [Data science](assets/data-science.jpg) | Completion | [Post](https://www.linkedin.com/feed/update/urn:li:activity:7502723411111149568/) |
+| CREATIVA Mansoura | [Machine Learning & AI](assets/machine-learning.jpg) | Completion | [Post](https://www.linkedin.com/feed/update/urn:li:activity:7508222586816856064/) |
+| RoboTech ASU | [Computer Vision](assets/computer-vision.jpg) | Appreciation | [Post](https://www.linkedin.com/feed/update/urn:li:activity:7506770999409852416/) |
+| CIB Egypt | [Generative AI in banking](assets/banking.jpg) | Attendance | [Post](https://www.linkedin.com/feed/update/urn:li:activity:7500944899005980673/) |
+
+Expand the entries below for course topics, dates and previews.
 
 ## Testing and leadership
 
@@ -80,4 +91,10 @@ I attended the August 2026 course on banking applications of generative AI. The 
 
 ## Selected projects
 
-[Restaurant reservations](https://github.com/malakanwer23/oracle-forms-database) · [US vaccination and mortality](https://github.com/malakanwer23/us-vaccination-mortality-analysis) · [Void Warrior](https://github.com/malakanwer23/void-warrior-sfml)
+[LinkedIn project descriptions](https://www.linkedin.com/in/malak-anwer/details/projects/) · [GitHub portfolio](https://github.com/malakanwer23)
+
+| Project | Original work | In the repository |
+| --- | --- | --- |
+| [Oracle restaurant reservations](https://github.com/malakanwer23/oracle-forms-database) | [Database presentation](https://www.linkedin.com/feed/update/urn:li:activity:7421103539621613568/) | Schema preview and a companion example for testing booking constraints |
+| [US vaccination and mortality](https://github.com/malakanwer23/us-vaccination-mortality-analysis) | [Statistical report](https://www.linkedin.com/feed/update/urn:li:activity:7424827945623527424/) | Original scatter plot and a separate Python tool for exploring new data |
+| [Void Warrior](https://github.com/malakanwer23/void-warrior-sfml) | [Team recording](https://www.linkedin.com/feed/update/urn:li:ugcPost:7366846181554933765/) | Gameplay preview, stage comparisons and suggested tests |
